@@ -1,29 +1,15 @@
-# Python
 __pycache__/
 *.py[cod]
-*.egg-info/
 .venv/
 env/
-
-# IDE
-.vscode/
-.idea/
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Environment
 .env
 *.key
 *.pem
-
-# Browser profile (sensitive - contains cookies/sessions)
 edge_browser_profile/
-
-# Collected data
 1688商品信息_采集结果/
-
-# Large model files
+*.xls
+*.xlsx
+*.zip
 *.bin
-*.safetensors
+.vscode/
+.idea/
