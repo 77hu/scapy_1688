@@ -614,7 +614,7 @@ def _get_llm():
     if "instance" not in _llm_cache:
         _llm_cache["instance"] = ChatOpenAI(
             model="qwen-plus",
-            api_key="sk-bc27616a5a7041ce82995da2220afbc6",
+            api_key=os.getenv("DASHSCOPE_API_KEY", ""),
             base_url="https://dashscope.aliyuncs.com/compatible-mode/v1",
         )
     return _llm_cache["instance"]
